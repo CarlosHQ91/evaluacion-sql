@@ -90,7 +90,7 @@ Diseñada para permitir que un grupo completo de estudiantes realice su examen o
 ## 🔐 Credenciales del Docente
 
 * **Ruta de Acceso:** `/docente`
-* **PIN Maestro:** `Carlos.26` *(configurable en `servidor_evaluacion.py`)*
+* **PIN Maestro:** Configurable en `servidor_evaluacion.py`
 
 ---
 
